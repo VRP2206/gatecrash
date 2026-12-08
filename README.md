@@ -8,7 +8,10 @@ minutes.
 Built on Devvit Web for Reddit's Game of the Day hackathon. It runs as an interactive post: a new
 post appears in the community every day at midnight UTC.
 
-![The play screen](docs/shots/10-easy-failed.png)
+**Play it:** [r/VRP_Playground](https://www.reddit.com/r/VRP_Playground/) (open the newest
+"Gatecrash #N" post and tap Play). Code: [github.com/VRP2206/gatecrash](https://github.com/VRP2206/gatecrash).
+
+![Gatecrash: the splash, a solved board and the test report](https://raw.githubusercontent.com/VRP2206/gatecrash/main/docs/gallery/01-gatecrash.png)
 
 ## How to play
 
@@ -86,7 +89,7 @@ leaderboard.
 - **Logged-out players** can play the full board; progress is kept in the browser and the report
   offers a log-in so streaks can be saved.
 
-![The test report](docs/shots/12-report.png)
+![The test report, sharing to the thread, and the leaderboard](https://raw.githubusercontent.com/VRP2206/gatecrash/main/docs/gallery/04-reddit.png)
 
 ## Your data
 
@@ -130,12 +133,12 @@ press is re-simulated on the server and the placement is checked against the tra
   same code runs on Reddit, in tests and in the local harness.
 - **`src/client`**: `splash.*` is the inline post, written without React so it paints immediately;
   `game.*` is the expanded game. All colours, sizes and timings come from `theme/tokens.css`.
-- **Devvit Journeys** events are sent for start / progress / end. They are ignored by the platform
-  until the app is allowlisted; the game does not depend on them.
+- **Devvit Journeys** events are sent for start / progress / end. The platform accepts them as
+  valid but records them only for published versions; the game does not depend on them.
 - Accessibility: text contrast is at least 4.5:1; lit, wanted, right and wrong are always shown by
   shape as well as colour; controls are labelled and keyboard-operable; `prefers-reduced-motion`
   removes the travelling-signal animation and shortens the row replay.
-- Fonts are self-hosted and openly licensed; see [ASSETS.md](ASSETS.md).
+- Fonts are self-hosted and openly licensed; see [ASSETS.md](https://github.com/VRP2206/gatecrash/blob/main/ASSETS.md).
 
 ## Run it
 
@@ -165,5 +168,5 @@ npm run upload        # checks, then devvit upload. Never `devvit publish` durin
 
 The app name in `devvit.json` is `gatecrash-daily`; change it if that name is taken.
 
-More: [PLAN.md](PLAN.md) (build plan and status), [docs/platform-notes.md](docs/platform-notes.md)
-(the Devvit APIs used and what still needs approval), [docs/devvit-feedback.md](docs/devvit-feedback.md).
+More: [PLAN.md](https://github.com/VRP2206/gatecrash/blob/main/PLAN.md) (build plan and status), [docs/platform-notes.md](https://github.com/VRP2206/gatecrash/blob/main/docs/platform-notes.md)
+(the Devvit APIs used and what still needs approval), [docs/devvit-feedback.md](https://github.com/VRP2206/gatecrash/blob/main/docs/devvit-feedback.md).

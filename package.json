@@ -1,7 +1,7 @@
 {
   "private": true,
-  "name": "gatecrash",
-  "version": "0.1.0",
+  "name": "gatecrash-daily",
+  "version": "0.0.0",
   "license": "BSD-3-Clause",
   "type": "module",
   "scripts": {
@@ -10,7 +10,7 @@
     "dev:local": "tsx tools/dev/server.ts",
     "upload": "npm run check && devvit upload",
     "login": "devvit login",
-    "lint": "eslint 'src/**/*.{ts,tsx}' 'tools/**/*.ts'",
+    "lint": "eslint src tools",
     "format": "prettier --write .",
     "typecheck": "tsc --build",
     "test": "vitest run",

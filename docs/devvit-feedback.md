@@ -36,4 +36,14 @@ concrete suggestion.
 11. **`canRunAsUser` is exported but undocumented** (marked experimental in the types). Unclear
     whether apps should call it before a `runAs: 'USER'` action.
 
-_Add to this list after the first real `devvit playtest` — nothing above covers the upload flow yet._
+12. **`devvit login` succeeds, then `devvit upload` says the developer account is not set up.** The
+    login step does not mention that a separate account setup page
+    (`developers.reddit.com/create-account`) must be completed first, so you only find out after a
+    full build. *Suggestion:* check this at `devvit login` (or `devvit whoami`) and print the link there.
+13. **Upload's interactive prompts crash without a TTY.** Run from a script or an agent (stdin not
+    a terminal), the "finish setting up your developer account" menu throws
+    `ERR_USE_AFTER_CLOSE: readline was closed` with a Node stack trace instead of a message and a
+    non-zero exit. *Suggestion:* detect a non-interactive stdin, print the URL and exit cleanly, and
+    offer flags (e.g. `--yes`, `--app-name`) for every prompt.
+
+_Add to this list after the first real `devvit playtest`._
