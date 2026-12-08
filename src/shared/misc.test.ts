@@ -87,7 +87,10 @@ describe('score', () => {
   it('formats time', () => {
     expect(formatTime(48)).toBe('0:48');
     expect(formatTime(125)).toBe('2:05');
-    expect(formatTime(999_999)).toBe('99:59');
+    expect(formatTime(5999)).toBe('1:39:59');
+    expect(formatTime(3600)).toBe('1:00:00');
+    expect(formatTime(4 * 3600 + 28 * 60 + 3)).toBe('4:28:03');
+    expect(formatTime(999_999)).toBe('99:59:59');
   });
   it('ranks by charges, then time', () => {
     expect(rankScore(1, 500)).toBeLessThan(rankScore(2, 3));
