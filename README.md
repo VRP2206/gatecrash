@@ -124,7 +124,7 @@ press is re-simulated on the server and the placement is checked against the tra
 ## Tech notes
 
 - **Stack:** Devvit Web 0.15, React 19, TypeScript, Vite, Hono, Redis. No game engine: the board
-  is one SVG, and the animation is the copper traces themselves.
+  is one SVG, and the animation is the traces themselves: a live signal glows along the wire.
 - **`src/shared`** is the engine, pure TypeScript with no platform imports: generator, simulator,
   solver, calendar, scoring, streaks. A property test checks every reject rule over 2,000
   consecutive days at all three levels.

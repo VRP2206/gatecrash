@@ -82,8 +82,8 @@ play everything, with progress kept in the browser.
 - **Devvit Web**, with **React 19 + TypeScript + Vite** on the client and **Hono** on the server.
   Redis holds boards, progress, streaks, histograms and leaderboards. The scheduler makes the daily
   post, a moderator menu item makes it on demand, and the install trigger posts day 1 straight away.
-- **No game engine.** The board is one SVG, and the animation is the copper traces themselves: the
-  signal travels along them as a glow. The inline splash is written without React so it paints
+- **No game engine.** The board is one SVG, and the animation is the traces themselves: a live
+  signal glows along the wire. The inline splash is written without React so it paints
   immediately.
 - **Boards are generated, not hand-written.** For each level of day *N* the server seeds a random
   generator from the day, the level and a per-community salt. It builds a small layered circuit,
@@ -123,8 +123,9 @@ play everything, with progress kept in the browser.
 - An Easy board is meant to be solvable by someone who has never heard of a logic gate: the
   practice board teaches the whole game in three hints.
 - Infinite, fair daily content from a generator and solver, with no hand-made levels to run out of.
-- It looks like itself: a hobbyist's workbench at night, with a stencil typeface, copper traces,
-  amber bulbs, and a paper test report with a PASS stamp, not a stock component kit.
+- It looks like itself, not like a stock component kit: a cream page with an olive circuit board,
+  ink-black chips and peach live traces, Caprasimo headings, and a paper test report with a Pass
+  stamp. Endless mode is the same style after dark, on a terracotta board.
 - Accessible by default: text contrast of at least 4.5:1, nothing shown by colour alone,
   keyboard-operable controls, and reduced motion respected.
 
