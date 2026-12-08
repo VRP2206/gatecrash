@@ -63,8 +63,8 @@ export const Levels = ({
 
       <p className="page-lede">
         {isToday
-          ? 'Three boards today. Clear any one to keep your streak; clear all three for bragging rights.'
-          : 'An old set of boards. They are yours to replay, but they do not count for streaks.'}
+          ? 'Clear any one board today to keep your streak.'
+          : 'Old boards to replay. They do not count for streaks.'}
       </p>
 
       <ol className="level-list">

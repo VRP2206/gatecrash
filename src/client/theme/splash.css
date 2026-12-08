@@ -25,6 +25,14 @@
   height: 100%;
   z-index: -1;
 }
+/* Wider than the drawing: keep its shape and park it on the right, clear of the words. */
+@media (min-aspect-ratio: 400 / 512) {
+  .splash-art {
+    left: auto;
+    width: auto;
+    aspect-ratio: 400 / 512;
+  }
+}
 .art-blob {
   fill: var(--accent-2-soft);
 }
@@ -155,4 +163,7 @@
 }
 .splash-level.is-fused {
   border-color: var(--bad);
+}
+.splash-level.is-playing {
+  border-color: var(--accent);
 }

@@ -162,7 +162,7 @@ const power = async (page: Page) => {
 
 const main = async () => {
   const server = await startDevServer(5187);
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {});
   try {
     await botClimb(server.url, 150);
 

@@ -1463,8 +1463,8 @@ body {
 }
 .level {
   width: 100%;
-  min-height: 72px;
-  padding: var(--s3) var(--s4);
+  min-height: 64px;
+  padding: var(--s2) var(--s4);
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
@@ -1512,6 +1512,7 @@ body {
 }
 .level-blurb {
   font-size: var(--text-sm);
+  line-height: 1.3;
   color: var(--ink-2);
 }
 .level-state {
@@ -1528,7 +1529,8 @@ body {
 }
 .level-go {
   padding: var(--s1) var(--s3);
-  font-family: var(--font-display);
+  font-family: var(--font-text);
+  font-weight: 700;
   font-size: var(--text-md);
   color: var(--on-accent);
   background: var(--accent);

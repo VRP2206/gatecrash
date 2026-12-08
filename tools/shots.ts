@@ -76,7 +76,7 @@ const power = async (page: Page) => {
 
 const main = async () => {
   const server = await startDevServer(5183);
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {});
   const get = (p: string) => fetch(`${server.url}${p}`).then((r) => r.json());
   try {
     const phone = await browser.newContext({ viewport: { width: 360, height: 640 }, deviceScaleFactor: 2 });

@@ -44,8 +44,7 @@ const apply = (info: SplashResponse): void => {
       ...info.levels.map((l) => {
         const item = document.createElement('li');
         item.className = `splash-level is-${l.status}`;
-        const mark =
-          l.status === 'solved' ? `${l.charges}⚡` : l.status === 'fused' ? '✕' : l.status === 'playing' ? '…' : '';
+        const mark = l.status === 'solved' ? '✓' : l.status === 'fused' ? '✕' : '';
         item.textContent = mark ? `${LEVEL_LABEL[l.level]} ${mark}` : LEVEL_LABEL[l.level];
         return item;
       })

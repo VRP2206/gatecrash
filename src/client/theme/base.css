@@ -50,6 +50,8 @@ body {
   line-height: 1.4;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
+  /* Caprasimo has one weight: never let the browser smear a fake bold out of it. */
+  font-synthesis: none;
 }
 
 ::selection {
