@@ -35,13 +35,13 @@ const clientRoot = path.resolve(here, '../../src/client');
 
 export type DevServer = { url: string; close: () => Promise<void> };
 
-export const startDevServer = async (port = 5173): Promise<DevServer> => {
+export const startDevServer = async (port = 5173, subreddit = 'gatecrash_dev'): Promise<DevServer> => {
   const clock = { offset: 0 };
   const redis = createFakeRedis();
   const reddit = createFakeReddit();
   const ports = { redis, reddit, now: () => Date.now() + clock.offset };
   const who = new AsyncLocalStorage<Caller>();
-  const guest: Caller = { postId: null, userId: null, username: null, subreddit: 'gatecrash_dev' };
+  const guest: Caller = { postId: null, userId: null, username: null, subreddit };
   const api = createApp(ports, () => who.getStore() ?? guest);
   const game = createGame(ports);
   const endless = createEndless(ports);

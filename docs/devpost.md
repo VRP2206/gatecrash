@@ -169,7 +169,10 @@ Paste one at a time (25 max):
 4. `04-reddit.png`: share confirmation, shared, leaderboard
 5. `05-endless.png`: the weekly climb
 
-**Video demo link:** `<YOUTUBE OR VIMEO URL>`, public or unlisted, under 60 s. Shot list:
+**Video demo link:** `<YOUTUBE OR VIMEO URL>`. The rules say it must be **public** (not unlisted) and
+under 60 s. A finished 54 s cut is in `video/gatecrash-demo.mp4` (not in git). It was recorded from
+the real client in the local test build with sample players, and says so on its end card. The
+original shot list, if you would rather record on a phone:
 
 | Time | Shot |
 |---|---|
