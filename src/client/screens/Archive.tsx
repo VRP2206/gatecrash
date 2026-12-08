@@ -80,6 +80,12 @@ export const Archive = ({ current, onPick, onBack }: Props) => {
           ))}
         </ol>
       )}
+      {data && data.days.length <= 1 && (
+        <p className="notice">
+          This is the first day of boards here. Each new day joins this list at 00:00 UTC, and every one
+          of them stays playable.
+        </p>
+      )}
     </main>
   );
 };
